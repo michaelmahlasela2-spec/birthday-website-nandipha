@@ -1,0 +1,42 @@
+function nextScreen(num) {
+    document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
+    document.getElementById("screen" + num).classList.add("active");
+
+    if (num === 8) {
+        setTimeout(() => nextScreen(9), 3000);
+        startConfetti();
+    }
+}
+
+/* RUNAWAY BUTTON */
+const btn = document.addEventListener("mousemove", function(e) {
+    let runBtn = document.getElementById("runBtn");
+    if (!runBtn) return;
+
+    let x = Math.random() * window.innerWidth;
+    let y = Math.random() * window.innerHeight;
+
+    runBtn.style.position = "absolute";
+    runBtn.style.left = x + "px";
+    runBtn.style.top = y + "px";
+
+    runBtn.onclick = () => nextScreen(6);
+});
+
+/* CONFETTI EFFECT */
+function startConfetti() {
+    for (let i = 0; i < 100; i++) {
+        let conf = document.createElement("div");
+        conf.innerHTML = "🎉";
+        conf.style.position = "absolute";
+        conf.style.left = Math.random() * 100 + "vw";
+        conf.style.top = "-10px";
+        conf.style.fontSize = "20px";
+
+        document.body.appendChild(conf);
+
+        setInterval(() => {
+            conf.style.top = parseInt(conf.style.top) + 5 + "px";
+        }, 50);
+    }
+}

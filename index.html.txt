@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Miss G Birthday 🎉</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="app">
+
+    <!-- START SCREEN -->
+    <div class="screen active" id="screen1">
+        <h1>Hey Miss G! 💚</h1>
+        <button onclick="nextScreen(2)">Next ➡</button>
+    </div>
+
+    <div class="screen" id="screen2">
+        <p>
+            Hope your Birthday went well, because me and Chyntia saw your WhatsApp status 
+            and you were certainly enjoying your birthday 😊💚
+        </p>
+        <button onclick="nextScreen(3)">Next ➡</button>
+    </div>
+
+    <div class="screen" id="screen3">
+        <p>
+            And of course we took the time we had to finish your presents 🎁
+        </p>
+        <button onclick="nextScreen(4)">Next ➡</button>
+    </div>
+
+    <div class="screen" id="screen4">
+        <p>Ok enough talk now I've delayed you long enough 😄</p>
+        <button onclick="nextScreen(5)">Next ➡</button>
+    </div>
+
+    <!-- RUNAWAY BUTTON SCREEN -->
+    <div class="screen" id="screen5">
+        <h2>Try click the button below 😏</h2>
+        <button id="runBtn">Click Me</button>
+    </div>
+
+    <!-- HOLD UP SCREEN -->
+    <div class="screen" id="screen6">
+        <h1 class="hold">HOLD UP MISS G!</h1>
+        <p>
+            Before I continue... you need to answer a few questions Me & Chyntia came up with 😌
+        </p>
+        <button onclick="nextScreen(7)">Start ➡</button>
+    </div>
+
+    <!-- QUESTIONS -->
+    <div class="screen" id="screen7">
+        <h2>Questions Time 💚</h2>
+
+        <p>1. Which class is your favorite?</p>
+        <select>
+            <option>Class A</option>
+            <option>Class B</option>
+        </select>
+
+        <p>2. Who irritates you the most?</p>
+        <select>
+            <option>Abulele</option>
+            <option>Oyama 🥺💔</option>
+            <option>Zinidene</option>
+        </select>
+
+        <p>3. Why is green your favourite colour?</p>
+        <input type="text">
+
+        <p>4. Rate your birthday (1–10)</p>
+        <input type="number" min="1" max="10">
+
+        <p>5. Why did you choose to be a lecturer?</p>
+        <input type="text">
+
+        <p>6. What car would you want as a gift?</p>
+        <input type="text">
+
+        <br><br>
+        <button onclick="nextScreen(8)">Submit ➡</button>
+    </div>
+
+    <!-- LOADING -->
+    <div class="screen" id="screen8">
+        <h2>Loading surprise... 🎁</h2>
+        <div class="loader"></div>
+    </div>
+
+    <!-- FINAL -->
+    <div class="screen" id="screen9">
+        <h1 class="final">🎉 HAPPY BIRTHDAY MISS NANDIPHA GAGAYI 🎉</h1>
+        <p>You are amazing 💚✨</p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

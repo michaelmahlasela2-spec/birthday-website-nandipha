@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #c8f7c5, #fff59d);
+    text-align: center;
+}
+
+.screen {
+    display: none;
+    padding: 40px;
+}
+
+.active {
+    display: block;
+}
+
+/* BUTTON */
+button {
+    padding: 12px 20px;
+    font-size: 16px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* HOLD TEXT */
+.hold {
+    font-size: 20pt;
+    color: green;
+    -webkit-text-stroke: 1px yellow;
+}
+
+/* FINAL */
+.final {
+    font-size: 30pt;
+    color: green;
+    animation: pop 2s infinite alternate;
+}
+
+@keyframes pop {
+    from {transform: scale(1);}
+    to {transform: scale(1.1);}
+}
+
+/* LOADER */
+.loader {
+    margin: auto;
+    width: 50px;
+    height: 50px;
+    border: 5px solid #ccc;
+    border-top: 5px solid green;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    100% { transform: rotate(360deg); }
+}
